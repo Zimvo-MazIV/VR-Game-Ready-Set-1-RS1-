@@ -1,0 +1,5 @@
+C:/Users/csadv/Desktop/WVRV/Tut02 - Minimal VR Cardboard/.utmp/RelWithDebInfo/524y1h1p/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/csadv/Desktop/WVRV/Tut02 - Minimal VR Cardboard/.utmp/RelWithDebInfo/524y1h1p/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/csadv/Desktop/WVRV/Tut02 - Minimal VR Cardboard/.utmp/RelWithDebInfo/524y1h1p/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/csadv/Desktop/WVRV/Tut02 - Minimal VR Cardboard/.utmp/RelWithDebInfo/524y1h1p/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/csadv/Desktop/WVRV/Tut02 - Minimal VR Cardboard/.utmp/RelWithDebInfo/524y1h1p/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
