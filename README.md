@@ -54,11 +54,11 @@ There is no `.exe` build, so the game is played by running the project in the Un
 1. Install **Unity 6** via Unity Hub.
 2. Clone the repository:
    ```bash
-   git clone https://github.com/[your-username]/[your-repo].git
+   git clone https://github.com/Zimvo-MazIV/VR-Game-Ready-Set-1-RS1-.git
    ```
-3. In Unity Hub choose **Add**, then select the Unity project folder and open it with Unity 6.
-4. Open the scene `Robot Animations Demo`.
-5. Connect your controller and press **Play**.
+4. In Unity Hub choose **Add**, then select the Unity project folder and open it with Unity 6.
+5. Open the scene `Robot Animations Demo`.
+6. Connect your controller and press **Play**.
 
 > If the enemy doesn't move, select the ground object, open its **NavMesh Surface** component and click **Bake**.
 
@@ -71,7 +71,7 @@ There is no `.exe` build, so the game is played by running the project in the Un
 | Collect speed boosters | Roll over them |
 
 ## Documentation
-The full **Application Report** (`application report.docx`) is included alongside the Unity project and covers the design and development of the game.
+The full [**VR Application Report**](VR%20Application%20Report.docx) is included in this repository and covers the design and development of the game.
 
 ## Built With
 - **Unity 6**
@@ -82,28 +82,16 @@ The full **Application Report** (`application report.docx`) is included alongsid
 ## Project Structure
 ```
 ├── RobotCAMSphereOneAdventureV1.1.apk   # Android build
-├── application report.docx              # Project report
-├── [demo videos]                        # Android and Windows gameplay
-└── [Unity project folder]/
+├── VR Application Report.docx           # Project report
+├── VR_RS1_Android.mp4                   # Android gameplay video
+├── VR_RS1_Windows.mp4                   # Windows gameplay video
+└── Tut02 - Minimal VR Cardboard.../     # Unity project folder
     └── Assets/
-        ├── Scenes/
-        ├── Scripts/     # Enemy AI, health, spawning, speed boosters, etc.
-        └── Prefabs/
 ```
-
-## Roadmap
-- [ ] Screen flash and camera shake on hit
-- [ ] Knockback when touched by the enemy
-- [ ] More challenge rooms
-- [ ] Sound effects and music
-- [ ] Windows standalone build
 
 ## Credits
 - Robot and enemy assets: [asset pack / creator and link]
 - Prototype map: [source]
 
 ## Author
-**[Your Name]**: [GitHub profile link]
-
-## License
-[e.g. MIT]
+**Zandi Zimvo Mazingisa**: https://github.com/Zimvo-MazIV/
