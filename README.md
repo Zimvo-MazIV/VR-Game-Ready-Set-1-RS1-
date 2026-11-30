@@ -6,13 +6,11 @@ A VR evasion and puzzle game built in **Unity 6**, where you control a **robosph
 
 **Android (VR headset + controllers):**
 
-[filename of Android video]
+https://github.com/Zimvo-MazIV/VR-Game-Ready-Set-1-RS1-/blob/main/VR_RS1_Android.mp4
 
 **Windows (PC + controller):**
 
-[filename of Windows video]
-
-> To embed a video so it plays right in the README, edit the file on GitHub and drag and drop the video file into the editor. GitHub will generate a link that turns into a playable video once committed. Videos are also available directly in the repository files.
+https://github.com/Zimvo-MazIV/VR-Game-Ready-Set-1-RS1-/blob/main/VR_RS1_Windows.mp4
 
 ## Gameplay
 
